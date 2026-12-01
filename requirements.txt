@@ -1,0 +1,6 @@
+av
+pyvirtualcam
+numpy
+customtkinter
+pillow
+pyinstaller
